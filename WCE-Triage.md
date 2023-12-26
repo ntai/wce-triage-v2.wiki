@@ -2,7 +2,7 @@
 
 * Triage
 
-* Disk Image operations
+* [Disk Image Operations](https://github.com/ntai/wce-triage-v2/wiki/Disk-Image-Operations)
 
 # Triage operation
 
