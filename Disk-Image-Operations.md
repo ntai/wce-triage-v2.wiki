@@ -37,3 +37,8 @@ File system shrike/expand allows the created disk image to fit with any partitio
 
 When creating disk image, it is important to choose the disk image type.
 
+# Syncing disk images
+
+Disk images are stored under the subdirectory of `/usr/local/share/wce/wce-disk-images`. Each sub-directory represents a disk image type.
+
+See disk image type for the details.
