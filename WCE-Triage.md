@@ -4,7 +4,7 @@
 
 * [Disk Image Operations](https://github.com/ntai/wce-triage-v2/wiki/Disk-Image-Operations)
 
-# Triage operation
+# Triaging a computer
 
 Triage app provides the system profile to WCE volunteers so that the assessment is uniform and efficient.
 
